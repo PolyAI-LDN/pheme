@@ -32,7 +32,7 @@ filelock==4.3.0
 fonttools==4.60.2
 frozenlist==1.4.0
 fsspec==2026.6.0
-gradio==3.48.0
+gradio==6.16.0
 gradio_client==0.6.1
 greenlet==3.0.1
 h11==0.14.0
