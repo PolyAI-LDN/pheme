@@ -105,7 +105,7 @@ pylatexenc==2.10
 pyparsing==3.1.1
 python-dateutil==2.8.2
 python-multipart==0.0.31
-pytorch-lightning==2.1.2
+pytorch-lightning==2.4.0
 pytorch-metric-learning==2.3.0
 pytz==2023.3.post1
 PyYAML==6.0.1
