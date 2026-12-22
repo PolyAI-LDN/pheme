@@ -148,7 +148,7 @@ torch-pitch-shift==1.2.4
 torchaudio==2.1.1
 torchmetrics==1.2.1
 torchvision==0.16.1
-tqdm==4.66.1
+tqdm==4.66.3
 transformers==4.35.2
 triton==2.1.0
 typer==0.9.0
