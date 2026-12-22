@@ -119,7 +119,7 @@ rpds-py==0.13.2
 ruamel.yaml==0.18.5
 ruamel.yaml.clib==0.2.8
 safetensors==0.4.1
-scikit-learn==1.3.2
+scikit-learn==1.5.0
 scipy==1.11.4
 segments==2.2.1
 semantic-version==2.10.0
