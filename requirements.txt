@@ -35,7 +35,7 @@ fsspec==2026.6.0
 gradio==6.16.0
 gradio_client==0.6.1
 greenlet==3.0.1
-h11==0.14.0
+h11==0.16.0
 httpcore==1.0.2
 httpx==0.25.2
 huggingface-hub==0.19.4
