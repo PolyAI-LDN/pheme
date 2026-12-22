@@ -86,7 +86,7 @@ orjson==3.11.6
 packaging==23.2
 pandas==2.1.3
 phonemizer==3.2.1
-Pillow==10.1.0
+Pillow==13.0.0
 platformdirs==4.0.0
 pooch==1.8.0
 primePy==1.3
