@@ -52,7 +52,7 @@ kiwisolver==1.4.5
 language-tags==1.2.0
 lazy_loader==0.3
 librosa==0.10.1
-lightning==2.1.2
+lightning==2.6.6
 lightning-utilities==0.10.0
 llvmlite==0.41.1
 lxml==4.9.3
