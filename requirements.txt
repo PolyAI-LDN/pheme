@@ -28,7 +28,7 @@ einops==0.7.0
 exceptiongroup==1.2.0
 fastapi==0.104.1
 ffmpy==0.3.1
-filelock==3.13.1
+filelock==4.3.0
 fonttools==4.46.0
 frozenlist==1.4.0
 fsspec==2023.10.0
